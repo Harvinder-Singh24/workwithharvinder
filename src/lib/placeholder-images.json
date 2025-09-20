@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "harvinder-profile",
+      "description": "Profile picture of Harvinder Singh",
+      "imageUrl": "https://picsum.photos/seed/harvinder-profile/500/500",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "case-study-ig",
+      "description": "Image for Instagram growth case study",
+      "imageUrl": "https://picsum.photos/seed/case-study-ig/600/400",
+      "imageHint": "social media"
+    },
+    {
+      "id": "case-study-ads",
+      "description": "Image for Paul Levine ads case study",
+      "imageUrl": "https://picsum.photos/seed/case-study-ads/600/400",
+      "imageHint": "charts analytics"
+    },
+    {
+      "id": "case-study-ai",
+      "description": "Image for Gynoveda AI workflow case study",
+      "imageUrl": "https://picsum.photos/seed/case-study-ai/600/400",
+      "imageHint": "ai workflow"
+    },
+    {
+      "id": "case-study-linkedin",
+      "description": "Image for LinkedIn client acquisition case study",
+      "imageUrl": "https://picsum.photos/seed/case-study-linkedin/600/400",
+      "imageHint": "business meeting"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar for testimonial 1",
+      "imageUrl": "https://picsum.photos/seed/testimonial-1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar for testimonial 2",
+      "imageUrl": "https://picsum.photos/seed/testimonial-2/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Avatar for testimonial 3",
+      "imageUrl": "https://picsum.photos/seed/testimonial-3/100/100",
+      "imageHint": "woman portrait"
+    }
+  ]
 }
