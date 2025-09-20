@@ -26,7 +26,7 @@ export function About() {
         </div>
         <div className="md:col-span-3 space-y-4 text-lg text-muted-foreground">
           <p>
-            My journey started from scratch, fueled by a passion for building things that matter. I launched my own agency and dove headfirst into the world of digital marketing, learning to navigate the ever-changing landscape of social media.
+            I'm a software developer passionate about building SaaS tools and have extensive experience with e-commerce, including dropshipping and running successful Facebook ad campaigns. My journey started from scratch, fueled by a passion for building things that matter.
           </p>
           <p>
             One of my proudest achievements was growing Instagram accounts from <span className="text-primary font-bold">0 to over 300,000 followers</span>, discovering the secrets to viral growth and authentic engagement.
