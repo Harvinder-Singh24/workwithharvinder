@@ -42,20 +42,20 @@ export function Testimonials() {
           align: 'start',
           loop: true,
         }}
-        className="w-full max-w-4xl mx-auto"
+        className="w-full max-w-5xl mx-auto"
       >
         <CarouselContent>
           {testimonials.map((testimonial) => {
             const image = PlaceHolderImages.find((img) => img.id === testimonial.id);
             return (
-              <CarouselItem key={testimonial.id} className="md:basis-1/2">
-                <div className="p-1">
-                  <Card className="h-full bg-card">
+              <CarouselItem key={testimonial.id} className="md:basis-1/2 lg:basis-1/3">
+                <div className="p-4">
+                  <Card className="h-full bg-card shadow-sm">
                     <CardContent className="flex flex-col items-center text-center p-8 gap-6">
                       <p className="text-lg italic text-foreground">
                         "{testimonial.quote}"
                       </p>
-                      <div className="flex items-center gap-4">
+                      <div className="flex items-center gap-4 mt-auto">
                         <Avatar>
                           {image && <AvatarImage src={image.imageUrl} alt={testimonial.name} data-ai-hint={image.imageHint} />}
                           <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
@@ -72,8 +72,8 @@ export function Testimonials() {
             );
           })}
         </CarouselContent>
-        <CarouselPrevious className="hidden md:inline-flex" />
-        <CarouselNext className="hidden md:inline-flex" />
+        <CarouselPrevious className="hidden xl:inline-flex" />
+        <CarouselNext className="hidden xl:inline-flex" />
       </Carousel>
     </SectionWrapper>
   );

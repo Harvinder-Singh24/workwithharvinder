@@ -33,13 +33,13 @@ const caseStudiesData = [
 
 export function CaseStudies() {
   return (
-    <SectionWrapper id="work" className="bg-card">
+    <SectionWrapper id="work" className="bg-muted/40">
       <SectionHeader title="My Work" subtitle="Real results for real clients. Here's a glimpse of what I've accomplished." />
       <div className="grid md:grid-cols-2 gap-8">
         {caseStudiesData.map((study) => {
           const image = PlaceHolderImages.find((img) => img.id === study.id);
           return (
-            <Card key={study.id} className="group overflow-hidden flex flex-col bg-background/30 hover:border-primary/50 transition-colors duration-300">
+            <Card key={study.id} className="group overflow-hidden flex flex-col bg-card shadow-sm hover:shadow-lg transition-all duration-300">
               <div className="relative aspect-video overflow-hidden">
                 {image && (
                   <Image
